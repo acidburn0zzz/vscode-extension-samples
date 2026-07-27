@@ -232,9 +232,9 @@
 		"@types/node": "^12.12.0",
 		"@types/rimraf": "^2.0.2",
 		"@types/vscode": "^1.52.0",
-		"@typescript-eslint/eslint-plugin": "^4.16.0",
-		"@typescript-eslint/parser": "^4.16.0",
-		"eslint": "^7.21.0",
+		"@typescript-eslint/eslint-plugin": "^8.65.0",
+		"@typescript-eslint/parser": "^8.65.0",
+		"eslint": "^10.8.0",
 		"typescript": "^4.4.3"
 	},
 	"dependencies": {
@@ -242,6 +242,6 @@
 		"jsonc-parser": "^0.4.2",
 		"minimist": "^0.2.1",
 		"mkdirp": "^0.5.1",
-		"rimraf": "^2.6.2"
+		"rimraf": "^6.1.3"
 	}
 }
